@@ -1,0 +1,10 @@
+# 敏感凭证不要提交到 Git
+inbox/credentials.env
+.env
+*.env.local
+
+# 用户上传的商品图（体积大）
+inbox/images/
+
+# macOS
+.DS_Store
